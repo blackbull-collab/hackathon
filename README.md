@@ -1,5 +1,6 @@
 # Apocalypse Alarm Control Panel
-<img width="1705" height="602" alt="image" src="https://github.com/user-attachments/assets/f60cd5cd-a166-485d-94c8-7d5e45ded27c" />
+<img width="1853" height="917" alt="image" src="https://github.com/user-attachments/assets/d1e5b9c8-b002-4db0-a5b6-8932c60ad4d0" />
+
 
 
 A full-stack web application featuring an alarm clock with apocalyptic-themed interruptions.
